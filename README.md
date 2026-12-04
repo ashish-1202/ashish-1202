@@ -20,7 +20,7 @@ Building my foundation in cloud infrastructure, automation, containerization and
 
 | Category | Technologies |
 |---|---|
-| Programming | Python, C++, Java |
+| Programming | Python, C++, Java, Node JS, Scala |
 | Operating Systems | Linux, Ubuntu |
 | Version Control | Git, GitHub |
 | Containers | Docker |
